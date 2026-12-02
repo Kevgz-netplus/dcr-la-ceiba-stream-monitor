@@ -1,5 +1,5 @@
 {
-  "online": true,
-  "lastChecked": "2026-12-01T19:52:18.632Z",
-  "message": "Stream activo"
+  "online": false,
+  "lastChecked": "2026-12-02T15:54:48.382Z",
+  "message": "Señal no disponible (HTTP 404)"
 }
